@@ -1,0 +1,15 @@
+This package redistributes and derives from two upstream works:
+
+1. Azimuth (Microsoft Research) — BSD 3-Clause.
+   https://github.com/MicrosoftResearch/Azimuth
+   The files azimuth_rs2_model.npz and azimuth_rs2_nopos.npz are derived from
+   Azimuth's saved_models/V3_model_full.pickle and V3_model_nopos.pickle.
+   1000guides.csv is Azimuth's own test fixture, redistributed unchanged.
+
+2. Biopython 1.63 — Biopython License Agreement.
+   tm_staluc_real.py is taken from Bio/SeqUtils/MeltingTemp.py.
+
+New code in this package (model.py, features.py, predict.py, py2dict.py,
+test_port.py) is released under the BSD 3-Clause License to match upstream.
+
+Retain the upstream copyright notices above in any redistribution.
